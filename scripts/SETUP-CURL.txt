@@ -1,0 +1,10 @@
+
+Install libcurl with TLS (Schannel) using vcpkg:
+
+1) Install vcpkg if needed: https://github.com/microsoft/vcpkg
+2) In a Developer PowerShell for VS 2022:
+   vcpkg install curl[schannel,ssl]:x64-windows
+   vcpkg integrate install
+
+Open the solution in the same shell so $(VcpkgRoot) is defined.
+Alternatively, set VcpkgRoot manually in VS (Project Properties -> User Macros).
